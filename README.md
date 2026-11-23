@@ -83,3 +83,7 @@ if you're interested, feel free to look around the repo, open an issue, or share
 ## contributing
 
 if you want to help out, check [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## infrastructure acknowledgement
+
+if BlueServers approves the hosting application, i'll acknowledge BlueServers here as an infrastructure partner for as long as the provided server is being used for Herald. no sponsorship or hosting support has been confirmed yet.
