@@ -1,6 +1,6 @@
-# Contributing to Herald Reborn
+# Contributing to Finch
 
-Thanks for helping build Herald Reborn. The project is in an early stage, so clear, sourced, small contributions are especially useful.
+Thanks for helping build Finch. The project is in an early stage, so clear, sourced, small contributions are especially useful.
 
 ## Knowledge-entry guidelines
 

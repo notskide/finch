@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Regression tests for the bounded Herald Dictionary context builder."""
+"""Regression tests for the bounded Finch Dictionary context builder."""
 from pathlib import Path
 import sys
 import unittest

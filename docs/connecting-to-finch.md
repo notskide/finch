@@ -1,17 +1,19 @@
-# connect to Herald
+# connect to Finch
 
-so you want to use Herald in your own project? this is the guide.
+so you want to use Finch in your own project? this is the guide.
 
-the Herald API is ready at:
+the Finch API is ready at:
 
 **https://herald.wisp.uno**
 
-the API interface and routes are ready to be used. the AI model itself hasn't been implemented into the API yet, so chat requests won't generate actual Herald responses for now. that part is still being worked on.
+The existing hostname is unchanged for now. Renaming the project and model IDs does not automatically migrate DNS or hosting.
+
+the API interface and routes are ready to be used. the AI model itself hasn't been implemented into the API yet, so chat requests won't generate actual Finch responses for now. that part is still being worked on.
 
 ## 1. what you'll need
 
-- the Herald API URL: `https://herald.wisp.uno`
-- a Herald API key, if authentication is enabled for your access
+- the Finch API URL: `https://herald.wisp.uno`
+- a Finch API key, if authentication is enabled for your access
 - Python 3.10+ or a recent Node.js release, depending on the example you choose
 
 don't put private server credentials or upstream provider keys in your project. keep your own API key private too.
@@ -21,8 +23,8 @@ don't put private server credentials or upstream provider keys in your project. 
 you can use the public URL directly:
 
 ~~~sh
-export HERALD_API_BASE_URL="https://herald.wisp.uno"
-export HERALD_API_KEY="YOUR_HERALD_API_KEY"
+export FINCH_API_BASE_URL="https://herald.wisp.uno"
+export FINCH_API_KEY="YOUR_FINCH_API_KEY"
 ~~~
 
 don't add a trailing slash to the base URL. keep your API key in an environment variable and never commit a real key to GitHub.
@@ -31,7 +33,7 @@ don't add a trailing slash to the base URL. keep your API key in an environment 
 
 this uses Python's standard library, so no extra packages are needed.
 
-save as `herald_example.py`:
+save as `finch_example.py`:
 
 ~~~python
 import json
@@ -39,11 +41,11 @@ import os
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
-BASE_URL = os.environ.get("HERALD_API_BASE_URL", "https://herald.wisp.uno").rstrip("/")
-API_KEY = os.environ["HERALD_API_KEY"]
+BASE_URL = os.environ.get("FINCH_API_BASE_URL", "https://herald.wisp.uno").rstrip("/")
+API_KEY = os.environ["FINCH_API_KEY"]
 
 
-def ask_herald(message: str, model: str = "herald-core") -> str:
+def ask_finch(message: str, model: str = "finch-swift") -> str:
     payload = {
         "model": model,
         "messages": [{"role": "user", "content": message}],
@@ -64,24 +66,24 @@ def ask_herald(message: str, model: str = "herald-core") -> str:
             result = json.loads(response.read().decode("utf-8"))
     except HTTPError as exc:
         detail = exc.read().decode("utf-8", errors="replace")
-        raise RuntimeError(f"Herald API returned HTTP {exc.code}: {detail}") from exc
+        raise RuntimeError(f"Finch API returned HTTP {exc.code}: {detail}") from exc
     except URLError as exc:
-        raise RuntimeError(f"Could not reach the Herald API: {exc.reason}") from exc
+        raise RuntimeError(f"Could not reach the Finch API: {exc.reason}") from exc
 
     try:
         return result["choices"][0]["message"]["content"]
     except (KeyError, IndexError, TypeError) as exc:
-        raise RuntimeError("Herald returned an unexpected chat response.") from exc
+        raise RuntimeError("Finch returned an unexpected chat response.") from exc
 
 
 if __name__ == "__main__":
-    print(ask_herald("Hello, Herald!"))
+    print(ask_finch("Hello, Finch!"))
 ~~~
 
 run it with:
 
 ~~~sh
-python herald_example.py
+python finch_example.py
 ~~~
 
 **heads up:** the API is ready, but the AI model hasn't been connected yet. this example shows how your project will send a request once model integration is finished. it isn't expected to return an AI generated answer yet.
@@ -90,17 +92,17 @@ python herald_example.py
 
 this uses the built in `fetch` API available in modern Node.js.
 
-save as `herald-example.mjs`:
+save as `finch-example.mjs`:
 
 ~~~javascript
-const baseUrl = (process.env.HERALD_API_BASE_URL || "https://herald.wisp.uno").replace(/\\/$/, "");
-const apiKey = process.env.HERALD_API_KEY;
+const baseUrl = (process.env.FINCH_API_BASE_URL || "https://herald.wisp.uno").replace(/\\/$/, "");
+const apiKey = process.env.FINCH_API_KEY;
 
 if (!apiKey) {
-  throw new Error("Set HERALD_API_KEY first.");
+  throw new Error("Set FINCH_API_KEY first.");
 }
 
-async function askHerald(message, model = "herald-core") {
+async function askFinch(message, model = "finch-swift") {
   const response = await fetch(baseUrl + "/v1/chat/completions", {
     method: "POST",
     headers: {
@@ -118,7 +120,7 @@ async function askHerald(message, model = "herald-core") {
 
   if (!response.ok) {
     throw new Error(
-      "Herald API returned HTTP " + response.status + ": " +
+      "Finch API returned HTTP " + response.status + ": " +
       (result?.error?.message ?? "Unknown API error")
     );
   }
@@ -126,13 +128,13 @@ async function askHerald(message, model = "herald-core") {
   return result.choices?.[0]?.message?.content ?? "";
 }
 
-console.log(await askHerald("Hello from Node.js!"));
+console.log(await askFinch("Hello from Node.js!"));
 ~~~
 
 run it with:
 
 ~~~sh
-node herald-example.mjs
+node finch-example.mjs
 ~~~
 
 the example is ready for when the model is connected. until then, chat requests won't produce a generated response.
@@ -141,11 +143,11 @@ the example is ready for when the model is connected. until then, chat requests 
 
 ~~~sh
 curl "https://herald.wisp.uno/v1/chat/completions" \
-  -H "Authorization: Bearer $HERALD_API_KEY" \
+  -H "Authorization: Bearer $FINCH_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{
-    "model": "herald-core",
-    "messages": [{"role": "user", "content": "Hello, Herald!"}],
+    "model": "finch-swift",
+    "messages": [{"role": "user", "content": "Hello, Finch!"}],
     "stream": false
   }'
 ~~~
@@ -177,6 +179,6 @@ the routes are part of the API interface. model backed chat generation is not av
 - don't share private test keys publicly.
 - the initial API version does not support streaming responses.
 
-## about herald-link
+## about finch-link
 
-these examples call the HTTP API directly, so developers can start integrating without waiting for a client library. a dedicated `herald-link` SDK could wrap the same API later with a simpler interface, retries, and clearer errors.
+these examples call the HTTP API directly, so developers can start integrating without waiting for a client library. a dedicated `finch-link` SDK could wrap the same API later with a simpler interface, retries, and clearer errors.

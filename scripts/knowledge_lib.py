@@ -1,4 +1,4 @@
-"""Dependency-free loading and lexical retrieval for the Herald dictionary."""
+"""Dependency-free loading and lexical retrieval for the Finch dictionary."""
 from __future__ import annotations
 import json
 import math

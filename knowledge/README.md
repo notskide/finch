@@ -1,6 +1,6 @@
-# herald's knowledge dictionary
+# finch's knowledge dictionary
 
-this folder is basically Herald's reference shelf.
+this folder is basically Finch's reference shelf.
 
 there are **82 indexed topics** here right now. they cover AI basics, model training, retrieval and RAG, inference, agents, multimodal systems, evaluation, security, and responsible deployment.
 

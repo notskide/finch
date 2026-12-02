@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Regression tests for Herald Dictionary retrieval; standard library only."""
+"""Regression tests for Finch Dictionary retrieval; standard library only."""
 from pathlib import Path
 import sys
 import unittest

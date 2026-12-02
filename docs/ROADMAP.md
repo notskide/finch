@@ -1,4 +1,4 @@
-# Herald Reborn roadmap
+# Finch roadmap
 
 This roadmap is provisional and will change as the project is tested.
 

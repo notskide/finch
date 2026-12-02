@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "description": "Search index for Herald Reborn's draft and reviewed knowledge entries. Paths are relative to this directory.",
+  "description": "Search index for Finch's draft and reviewed knowledge entries. Paths are relative to this directory.",
   "entries": [
     {
       "id": "adversarial-robustness-and-testing",

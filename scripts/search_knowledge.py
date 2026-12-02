@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Search Herald's knowledge dictionary without third-party packages."""
+"""Search Finch's knowledge dictionary without third-party packages."""
 from __future__ import annotations
 import argparse
 from pathlib import Path
@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_KNOWLEDGE_DIR = ROOT / "knowledge"
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Search the Herald Reborn knowledge dictionary.")
+    parser = argparse.ArgumentParser(description="Search the Finch Reborn knowledge dictionary.")
     parser.add_argument("--query", required=True, help="question or keywords to search for")
     parser.add_argument("--limit", type=int, default=5, help="maximum results to print")
     parser.add_argument("--tag", help="only return entries carrying this tag")
@@ -21,7 +21,7 @@ def main() -> int:
         entries = load_entries(args.knowledge_dir)
         results = search_entries(entries, args.query, limit=args.limit, tag=args.tag, status=args.status)
     except (OSError, ValueError, KeyError) as exc:
-        print(f"herald-search: {exc}", file=sys.stderr)
+        print(f"finch-search: {exc}", file=sys.stderr)
         return 2
     if not results:
         print("No matching entries. Try different words or remove the filters.")
