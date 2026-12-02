@@ -74,7 +74,7 @@ the [roadmap](docs/ROADMAP.md) has the planned work. the [API guide](docs/connec
 
 ## what's next?
 
-there's still a lot to do. i'm working on the model and inference setup, improving the knowledge tools, and trying to find compute that can keep Herald online 24/7.
+there's still a lot to do. i'm working on the model and inference setup, improving the knowledge tools, and planning how to use the infrastructure credits provided by ASCS Cloud. a public model-backed endpoint is still a work in progress.
 
 that's the goal. we're not there yet, but i'm still working on it.
 
@@ -86,4 +86,6 @@ if you want to help out, check [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## infrastructure acknowledgement
 
-if BlueServers approves the hosting application, i'll acknowledge BlueServers here as an infrastructure partner for as long as the provided server is being used for Herald. no sponsorship or hosting support has been confirmed yet.
+Herald is grateful to [ASCS Cloud](https://cloud.ascsonoway.com/) for providing cloud credits to support the project's infrastructure work. special thanks to Addison and the ASCS Cloud team for backing the project.
+
+ASCS Cloud is a small, independent provider, so occasional service interruptions may happen. uninterrupted uptime is not guaranteed.
