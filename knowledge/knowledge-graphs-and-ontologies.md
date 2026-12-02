@@ -19,7 +19,7 @@ Use stable identifiers, canonical names, aliases, and disambiguation rules. Reco
 
 Graph construction can be expensive and error-prone. The same name may refer to different entities, and different sources may use different names for one concept. Ontology constraints can also become brittle as a domain changes.
 
-For Herald, stable entry IDs and related-entry links already form a small explicit graph. Expand incrementally with aliases, concept types, and source-level provenance before adding a separate graph database.
+For Finch, stable entry IDs and related-entry links already form a small explicit graph. Expand incrementally with aliases, concept types, and source-level provenance before adding a separate graph database.
 
 ## Sources
 

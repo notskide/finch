@@ -19,7 +19,7 @@ Model weights, tokenizer files, inference engines, runtime code, training data, 
 
 Verify the source and version of converted or quantized weights. Public model hubs do not guarantee that every artifact is safe, audited, or suitable for production.
 
-For Herald, record the exact model source and license alongside measured quality and memory requirements. Keep the artifact separate from the public Dictionary unless redistribution is allowed and repository size is reasonable. This is a technical checklist, not legal advice.
+For Finch, record the exact model source and license alongside measured quality and memory requirements. Keep the artifact separate from the public Dictionary unless redistribution is allowed and repository size is reasonable. This is a technical checklist, not legal advice.
 
 ## Sources
 

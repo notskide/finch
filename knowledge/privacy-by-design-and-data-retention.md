@@ -19,7 +19,7 @@ Collect only what is needed. Avoid unnecessary sensitive data in prompts. Restri
 
 Document purposes, permissions or lawful basis, vendor terms, user notices, access rights, incident response, and deletion mechanisms as appropriate to the jurisdiction. Legal obligations vary, so this entry is not legal advice.
 
-For Herald, default to not retaining raw conversations unless the feature is necessary and clearly communicated. Store operational metrics without full prompt contents whenever possible.
+For Finch, default to not retaining raw conversations unless the feature is necessary and clearly communicated. Store operational metrics without full prompt contents whenever possible.
 
 ## Sources
 

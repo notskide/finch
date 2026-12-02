@@ -30,7 +30,7 @@ The knowledge store can be updated without retraining the model. Entries can be 
 
 RAG does not guarantee correctness. Search may miss a relevant entry, rank a weak passage too highly, or retrieve outdated or malicious content. A model may misunderstand evidence or invent details beyond it. Retrieval and generation therefore need separate evaluation.
 
-For Herald, keep the dictionary inspectable, preserve stable entry IDs and sources, treat retrieved text as evidence rather than instructions, cite sources where possible, and allow an answer to say when evidence is insufficient. Begin with lexical search and add vector retrieval only when evaluation shows a need.
+For Finch, keep the dictionary inspectable, preserve stable entry IDs and sources, treat retrieved text as evidence rather than instructions, cite sources where possible, and allow an answer to say when evidence is insufficient. Begin with lexical search and add vector retrieval only when evaluation shows a need.
 
 ## Sources
 

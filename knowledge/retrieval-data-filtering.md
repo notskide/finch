@@ -19,7 +19,7 @@ For multi-user systems, filter by authenticated identity, tenant, role, and docu
 
 Use normalized tags, stable IDs, explicit missing-value rules, and separate source publication date from ingestion and verification dates. Test empty metadata, expired permissions, deleted documents, stale caches, and malformed filters.
 
-For Herald's public Dictionary, tags and review status can guide retrieval. These fields are not an access-control system by themselves, but the same pattern can later support scoped collections if permissions are implemented separately.
+For Finch's public Dictionary, tags and review status can guide retrieval. These fields are not an access-control system by themselves, but the same pattern can later support scoped collections if permissions are implemented separately.
 
 ## Sources
 

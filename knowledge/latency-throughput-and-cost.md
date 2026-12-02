@@ -19,7 +19,7 @@ Measure p50/p95/p99 latency, time to first token, generation speed, queue length
 
 Larger models and longer contexts often cost more but may improve capability. Batching can increase throughput while adding wait time. Caching saves repeated work but may serve stale results. Retrieving too few passages can remove necessary evidence.
 
-Set timeouts, bound concurrency, limit output length, and profile realistic simultaneous requests. Compare changes using the same evaluation set and report quality beside speed and cost. For Herald, establish a retrieval-only baseline before adding model inference.
+Set timeouts, bound concurrency, limit output length, and profile realistic simultaneous requests. Compare changes using the same evaluation set and report quality beside speed and cost. For Finch, establish a retrieval-only baseline before adding model inference.
 
 ## Sources
 

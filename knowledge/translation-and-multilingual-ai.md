@@ -19,7 +19,7 @@ For important content, use qualified reviewers and assess meaning preservation, 
 
 Product design should ask for the target language when ambiguous, preserve the original text for verification, and explain transliteration choices when relevant. Legal, medical, financial, and other high-impact translation may require qualified human review.
 
-For Herald, multilingual generation and multilingual retrieval are separate problems. Search may need aliases, translated metadata, transliteration, and language-aware tokenization. An English-only Dictionary will not reliably answer every question in another language just because a model can speak that language.
+For Finch, multilingual generation and multilingual retrieval are separate problems. Search may need aliases, translated metadata, transliteration, and language-aware tokenization. An English-only Dictionary will not reliably answer every question in another language just because a model can speak that language.
 
 ## Sources
 

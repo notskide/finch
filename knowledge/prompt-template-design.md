@@ -17,7 +17,7 @@ Useful components include the task, named input fields, source-grounded evidence
 
 Version each template and store that version alongside evaluation results. Test realistic inputs, ambiguous requests, empty retrieval, malicious text inside a retrieved page, long conversations, and conflicting instructions. Prefer small controlled edits so a regression can be traced.
 
-Longer prompts are not necessarily better: repetition can increase latency and distract from important instructions. Keep high-priority requirements explicit. For Herald, the template should tell the model when to use Dictionary evidence, how to cite entry IDs or source URLs, how to distinguish inference from evidence, and how to acknowledge missing support.
+Longer prompts are not necessarily better: repetition can increase latency and distract from important instructions. Keep high-priority requirements explicit. For Finch, the template should tell the model when to use Dictionary evidence, how to cite entry IDs or source URLs, how to distinguish inference from evidence, and how to acknowledge missing support.
 
 ## Sources
 
