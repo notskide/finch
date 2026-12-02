@@ -21,7 +21,7 @@ An AI system can appear to learn over time in several different ways. These mech
 - **Tool-assisted updates:** a system can propose facts from approved sources and send them through a controlled review workflow.
 - **Fine-tuning:** a pretrained model is further trained to adapt behavior or performance on a target task; it does not guarantee exact recall of individual facts.
 
-## Design implications for Finch
+## Design implications for Trelisq
 
 Start with external, inspectable memory. Store facts with stable IDs, source URLs, timestamps, status, and links to related concepts. Retrieval can select relevant information without retraining a model every time the repository changes.
 

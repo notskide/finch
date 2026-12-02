@@ -19,7 +19,7 @@ Describe the model, data, tools, user population, decision context, and deployme
 
 Reassess after material changes to the model, prompts, retrieval data, integrations, or target users. Keep incident reports and lessons learned. Public documentation should state what has and has not been tested.
 
-For Finch, useful initial controls include traceable sources, input limits, secret protection, honest handling of empty retrieval, bounded tool access, and measured memory and latency.
+For Trelisq, useful initial controls include traceable sources, input limits, secret protection, honest handling of empty retrieval, bounded tool access, and measured memory and latency.
 
 ## Sources
 

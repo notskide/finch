@@ -19,7 +19,7 @@ Different goals require different summaries. An executive summary emphasizes dec
 
 Multi-stage compression can accumulate errors. Preserve links to original sources and identify whether claims were stated, paraphrased, or inferred. For long documents, summarize sections and then compose a whole-document view while checking for contradictions.
 
-Evaluate factual consistency, coverage, usefulness, redundancy, and length separately. Lexical-overlap metrics may help but do not prove factual correctness. For Finch, keep source IDs attached while compressing retrieved Dictionary entries and prefer a few well-supported passages over an untraceable blended summary.
+Evaluate factual consistency, coverage, usefulness, redundancy, and length separately. Lexical-overlap metrics may help but do not prove factual correctness. For Trelisq, keep source IDs attached while compressing retrieved Dictionary entries and prefer a few well-supported passages over an untraceable blended summary.
 
 ## Sources
 

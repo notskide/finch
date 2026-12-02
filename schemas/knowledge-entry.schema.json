@@ -1,8 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/notskide/herald-reborn/blob/main/schemas/knowledge-entry.schema.json",
-  "title": "Herald Reborn Knowledge Entry Metadata",
-  "description": "Schema for metadata fields used by Herald Reborn knowledge entries.",
+  "$id": "https://github.com/notskide/trelisq/blob/main/schemas/knowledge-entry.schema.json",
+  "title": "Trelisq Knowledge Entry Metadata",
+  "description": "Schema for metadata fields used by Trelisq knowledge entries.",
   "type": "object",
   "required": [
     "id",

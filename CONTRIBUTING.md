@@ -1,6 +1,6 @@
-# Contributing to Finch
+# Contributing to Trelisq
 
-Thanks for helping build Finch. The project is in an early stage, so clear, sourced, small contributions are especially useful.
+Thanks for helping build Trelisq. The project is in an early stage, so clear, sourced, small contributions are especially useful.
 
 ## Knowledge-entry guidelines
 

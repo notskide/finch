@@ -19,7 +19,7 @@ Design a decision rule from measurable signals: retrieval relevance, source qual
 
 Choose fallbacks that match the problem: ask for clarification when intent is ambiguous; state that evidence is missing when retrieval fails; provide a supported partial answer when possible; escalate high-impact cases; return a service error when infrastructure failed.
 
-Track harmful overconfidence and unnecessary refusals. An assistant that abstains on every query is not useful. For Finch, “the Dictionary has no relevant entry” is not the same as “the question has no answer.”
+Track harmful overconfidence and unnecessary refusals. An assistant that abstains on every query is not useful. For Trelisq, “the Dictionary has no relevant entry” is not the same as “the question has no answer.”
 
 ## Sources
 

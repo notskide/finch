@@ -24,7 +24,7 @@ Index choice affects latency, memory, insert and update cost, filtering, and rec
 
 Store vector records with stable document IDs, chunk IDs, source URLs, timestamps, access restrictions, and tags. A vector without source metadata is hard to cite or refresh. When documents change, ensure associated embeddings are updated or removed.
 
-Nearest-neighbor distance is not a factuality guarantee. A close result may be outdated, tangential, or contradicted by another entry. Finch's initial dictionary is small enough to start with keyword search; add vectors when evaluation shows they are worth the extra complexity.
+Nearest-neighbor distance is not a factuality guarantee. A close result may be outdated, tangential, or contradicted by another entry. Trelisq's initial dictionary is small enough to start with keyword search; add vectors when evaluation shows they are worth the extra complexity.
 
 ## Sources
 

@@ -1,16 +1,16 @@
-# Finch (formerly Herald)
+# Trelisq
 
-yoo, welcome to Finch.
+yoo, welcome to Trelisq.
 
-Finch is an AI assistant project i'm building. the goal is to give it its own language model, a knowledge base it can search through, and eventually an API that people can actually use.
+Trelisq is an AI assistant project i'm building. the goal is to give it its own language model, a knowledge base it can search through, and eventually an API that people can actually use.
 
 > **where we're at:** the current model checkpoint has been tested with the local inference setup. this repo has the knowledge collection, search and context building scripts, schemas, and docs. the model files aren't here, and there isn't a public 24/7 endpoint yet.
 
 ## what's in here?
 
-- **Finch Swift**: the everyday conversational model. its current checkpoint has been tested locally, but the weights aren't in this repo.
-- **Finch Raven**: the more capable model for programming and other demanding tasks. it's in development.
-- **Finch's Dictionary**: notes and references about AI, models, training, retrieval, tools, safety, and other related topics.
+- **Trelisq Swift**: the everyday conversational model. its current checkpoint has been tested locally, but the weights aren't in this repo.
+- **Trelisq Raven**: the more capable model for programming and other demanding tasks. it's in development.
+- **Trelisq's Dictionary**: notes and references about AI, models, training, retrieval, tools, safety, and other related topics.
 - **search and context tools**: scripts that find useful entries and prepare relevant information for the model.
 - **developer docs**: notes about the API prototype and what still needs to happen.
 
@@ -54,23 +54,23 @@ these scripts prepare information for a model. they don't generate a chat respon
 
 ## model and hosting situation
 
-the current Finch Swift checkpoint has been tested locally. i'm not publishing the underlying model details here.
+the current Trelisq Swift checkpoint has been tested locally. i'm not publishing the underlying model details here.
 
 a few things worth knowing:
 
 - the model checkpoint isn't stored in this repository.
-- the Dictionary and retrieval scripts support Finch, but they aren't the model itself.
-- the API guide describes the interface we're working towards. there isn't a public Finch API running yet.
-- `finch-swift` and `finch-raven` are example API model IDs. they don't mean two separate hosted models are available.
+- the Dictionary and retrieval scripts support Trelisq, but they aren't the model itself.
+- the API guide describes the interface we're working towards. there isn't a public Trelisq API running yet.
+- `trelisq-swift` and `trelisq-raven` are example API model IDs. they don't mean two separate hosted models are available.
 
-the [roadmap](docs/ROADMAP.md) has the planned work. the [API guide](docs/connecting-to-finch.md) explains the current prototype interface.
+the [roadmap](docs/ROADMAP.md) has the planned work. the [API guide](docs/connecting-to-trelisq.md) explains the current prototype interface.
 
 ## a few things i care about
 
 - **sources matter.** knowledge entries should link to where the information came from.
 - **don't make stuff up.** confirmed facts, guesses, and examples should be kept separate.
 - **keep it manageable.** small changes that can be tested are better than huge mystery updates.
-- **be realistic about compute.** Finch needs to work with the resources we can actually get.
+- **be realistic about compute.** Trelisq needs to work with the resources we can actually get.
 - **be honest about progress.** if something is experimental or not online yet, just say that.
 
 ## what's next?
@@ -87,6 +87,6 @@ if you want to help out, check [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## infrastructure acknowledgement
 
-Finch is grateful to [ASCS Cloud](https://cloud.ascsonoway.com/) for providing cloud credits to support the project's infrastructure work. special thanks to Addison and the ASCS Cloud team for backing the project.
+Trelisq is grateful to [ASCS Cloud](https://cloud.ascsonoway.com/) for providing cloud credits to support the project's infrastructure work. special thanks to Addison and the ASCS Cloud team for backing the project.
 
 ASCS Cloud is a small, independent provider, so occasional service interruptions may happen. uninterrupted uptime is not guaranteed.

@@ -19,7 +19,7 @@ When sources conflict, record the conflict and context instead of choosing silen
 
 Generated citations need verification against retrieved source identifiers or checked URLs. Models can invent plausible titles, authors, page numbers, and links. Never claim a source was checked if it was not.
 
-For Finch, maintain stable entry IDs and keep the index synchronized. Responses should identify the entry used and link to recorded sources where possible. If a source changes or becomes stale, re-review the dependent claims.
+For Trelisq, maintain stable entry IDs and keep the index synchronized. Responses should identify the entry used and link to recorded sources where possible. If a source changes or becomes stale, re-review the dependent claims.
 
 ## Sources
 

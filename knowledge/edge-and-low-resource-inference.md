@@ -19,7 +19,7 @@ Reduce footprint by choosing a compact model for the target task, using supporte
 
 CPU-only inference may work for tiny models and low traffic, but speed depends on processor, quantization kernel, context length, and runtime. A model file fitting on disk does not prove the model fits in RAM or runs fast enough.
 
-For Finch, benchmark retrieval alone, then the chosen model, then both under realistic traffic. This reveals whether the limiting factor is application code, model weights, context cache, or concurrency.
+For Trelisq, benchmark retrieval alone, then the chosen model, then both under realistic traffic. This reveals whether the limiting factor is application code, model weights, context cache, or concurrency.
 
 ## Sources
 
